@@ -26,9 +26,9 @@
 
 ## 🎬 演示
 
-<img src="docs/demo.gif" alt="TinyPet 演示：跟着打字、快捷键小动作、清理桌面截图、翻开手机" width="100%" />
+<img src="docs/typing.webp" alt="她跟着你打字：开心、大笑、冒汗、有点累，最后趴下" width="100%" />
 
-<p align="center"><a href="../../releases/latest">带声音的 1080p 原片在最新版的附件里 →</a></p>
+<p align="center"><sub>为了好看，动图里每个阶段缩短了；实际要连续飞快地打 15 秒左右，她才会趴下。</sub><br /><a href="../../releases/latest">更多功能的宣传片（1080p，有声音）在最新版的附件里 →</a></p>
 
 <a id="features"></a>
 
