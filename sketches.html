@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>小黑动作草图</title>
+    <style>
+      :root { --bg: #eef1f0; --card: #f8f9f8; --ink: #2b2735; --muted: #6d6878; --line: #dcdfde; }
+      @media (prefers-color-scheme: dark) { :root { --bg: #1f1d25; --card: #2b2833; --ink: #f1eee8; --muted: #a9a3b3; --line: #3b3745; } }
+      * { box-sizing: border-box; }
+      body { margin: 0; background: var(--bg); color: var(--ink); font: 14px -apple-system, "PingFang SC", sans-serif; }
+      main { max-width: 1100px; margin: 0 auto; padding: 20px 16px 40px; }
+      h1 { font-size: 20px; margin: 0 0 4px; }
+      .lead { color: var(--muted); margin: 0 0 18px; font-size: 13px; }
+      .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(330px, 1fr)); gap: 14px; }
+      figure { margin: 0; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 10px; }
+      .stage { position: relative; width: 100%; aspect-ratio: 760 / 994; background: radial-gradient(circle at 50% 40%, #f9faf9, #dfe4e4 72%); border-radius: 8px; overflow: hidden; }
+      .stage canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+      .tag { position: absolute; top: 4px; left: 50%; transform: translateX(-50%); padding: 0 8px; height: 18px; border-radius: 999px; background: rgba(43,39,53,.88); color: #f4f1ea; font: 11px/18px -apple-system, "PingFang SC", sans-serif; white-space: nowrap; }
+      figcaption { padding: 8px 2px 0; }
+      figcaption b { display: block; font-size: 14px; }
+      figcaption span { display: block; color: var(--muted); font-size: 12px; margin-top: 2px; line-height: 1.5; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>小黑干活时的动作 · 草图</h1>
+      <p class="lead">小黑本人、她的手和视线都是真实渲染器摆出来的；书、文件夹、放大镜这些道具是画在上面的草稿，定稿时会画进她的图层（手会真的握住道具）。</p>
+      <div class="grid" id="grid"></div>
+    </main>
+    <script type="module" src="/src/sketches.ts"></script>
+  </body>
+</html>

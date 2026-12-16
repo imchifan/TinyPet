@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>G娘</title>
+    <link rel="stylesheet" href="/src/menu.css" />
+  </head>
+  <body>
+    <div id="phone">
+    <main id="card">
+      <div class="sbar">
+        <button id="now" type="button" title="通知中心" aria-label="打开 Mac 的通知中心"></button>
+        <i class="cam"></i>
+        <span class="sright">
+          <button id="s-wifi" type="button" title="Wi‑Fi 菜单" aria-label="打开 Mac 的 Wi‑Fi 菜单"><svg viewBox="0 0 16 12" aria-hidden="true"><path class="b3" d="M1.2 4.3a9.7 9.7 0 0 1 13.6 0" /><path class="b2" d="M3.7 6.9a6.1 6.1 0 0 1 8.6 0" /><circle class="b1" cx="8" cy="10" r="1.5" /></svg></button>
+          <button id="batt" type="button" title="电池菜单" aria-label="打开 Mac 的电池菜单" hidden><svg viewBox="0 0 23 12" aria-hidden="true"><rect x=".6" y=".6" width="18.8" height="10.8" rx="3.4" /><path class="tip" d="M21 4.2v3.6" /><rect class="lv" x="2.5" y="2.5" width="15" height="7" rx="1.7" /><path class="bolt" d="M11.6 1.2L7.2 6.7h3.1L9 10.9l4.7-5.7h-3.2z" /></svg><span></span></button>
+        </span>
+      </div>
+      <div class="bar">
+        <span class="bar-ic" data-icon="search"></span>
+        <input id="q" type="text" autocomplete="off" spellcheck="false" placeholder="打开应用、找文件、算一算…" aria-label="告诉G娘想做什么" />
+      </div>
+      <section id="results" hidden></section>
+      <section id="files" hidden>
+        <div class="sec-head"><span id="files-title">拿到文件了</span><button id="files-close" class="mini" type="button" aria-label="收起" data-icon="x"></button></div>
+        <div id="files-names" class="names"></div>
+        <div id="files-actions" class="grid3"></div>
+        <div class="sec-head"><span>转换成</span><span class="hint" id="conv-hint">放在原文件旁边</span></div>
+        <div id="conv" class="chips"></div>
+      </section>
+      <section id="clean" hidden>
+        <div class="sec-head"><span>清理桌面截图</span><button id="clean-close" class="mini" type="button" aria-label="返回" data-icon="x"></button></div>
+        <div id="clean-range" class="chips"></div>
+        <div id="clean-thumbs" aria-hidden="true"></div>
+        <div id="clean-note" class="names"></div>
+        <button id="clean-undo" class="chip" type="button" hidden></button>
+        <div class="go"><button id="clean-no" type="button">取消</button><button id="clean-yes" type="button" class="main"></button></div>
+      </section>
+      <section id="acts" hidden>
+        <div class="sec-head"><span>表情 / 动作</span><button id="acts-close" class="mini" type="button" aria-label="返回" data-icon="x"></button></div>
+        <div class="stage">
+          <canvas id="acts-pet" aria-label="G娘预览"></canvas>
+          <div id="acts-now" aria-live="polite"></div>
+        </div>
+        <div id="acts-list"></div>
+      </section>
+      <section id="setup" hidden>
+        <div class="sec-head"><span>设置</span><button id="setup-close" class="mini" type="button" aria-label="返回" data-icon="x"></button></div>
+        <div id="setup-list"></div>
+      </section>
+      <section id="diary" hidden>
+        <div class="sec-head"><span>手帐</span><button id="diary-close" class="mini" type="button" aria-label="返回" data-icon="x"></button></div>
+      </section>
+      <section id="sign" hidden>
+        <div class="sec-head"><span>电子签名生成</span><button id="sign-close" class="mini" type="button" aria-label="返回" data-icon="x"></button></div>
+      </section>
+      <section id="days" hidden>
+        <div class="sec-head"><span>倒数日</span><button id="days-close" class="mini" type="button" aria-label="返回" data-icon="x"></button></div>
+      </section>
+      <section id="memes" hidden>
+        <div class="sec-head"><span>小表情</span><button id="memes-close" class="mini" type="button" aria-label="返回" data-icon="x"></button></div>
+      </section>
+      <div id="home">
+        <section id="iphone" class="wide" hidden></section>
+        <section>
+          <div class="sec-head"><span>常用</span></div>
+          <div id="toggles" class="grid3"></div>
+          <div id="duo"></div>
+          <div id="shots" class="wide" hidden></div>
+        </section>
+        <section>
+          <div class="sec-head"><span>剪贴板</span><span class="hint">点一下复制回去</span></div>
+          <div id="clips"></div>
+        </section>
+        <section id="quota" hidden>
+          <div class="sec-head"><span>Codex 额度<span id="plan"></span></span><button id="refresh" class="mini" type="button" title="刷新" aria-label="刷新额度" data-icon="refresh"></button></div>
+          <div class="q-card">
+            <div id="q-body" class="q-note">正在查询…</div>
+            <div id="q-next" hidden>
+              <div class="q-row"><span class="q-name">预测下次重置<small id="q-last"></small></span><b id="q-when"></b></div>
+              <div class="q-src"><span id="q-note"></span><button id="q-src" type="button" title="打开 codex-reset.com">数据：codex-reset.com</button></div>
+            </div>
+          </div>
+        </section>
+        <section>
+          <div class="sec-head"><span>这台电脑</span></div>
+          <div id="status"></div>
+        </section>
+      </div>
+      <nav id="actions"></nav>
+      <div id="toast" aria-live="polite"></div>
+    </main>
+    </div>
+    <script type="module" src="/src/menu.ts"></script>
+  </body>
+</html>

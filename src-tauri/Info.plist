@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>LSUIElement</key>
+  <true/>
+  <key>CFBundleDevelopmentRegion</key>
+  <string>zh-Hans</string>
+  <key>NSCameraUsageDescription</key>
+  <string>用充电线连接 iPhone 时，在G娘的大手机里显示它的画面。画面只在这台 Mac 上显示，不保存、不上传。</string>
+</dict>
+</plist>

@@ -1,0 +1,26 @@
+{
+  "name": "tiny-pet",
+  "version": "1.0.6",
+  "private": true,
+  "license": "MIT",
+  "description": "TinyPet — a desktop pet for macOS that types along with you, built on the KuroCat desktop-pet shell",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "tauri": "tauri",
+    "tauri:dev": "tauri dev",
+    "tauri:build": "tauri build",
+    "package": "bash scripts/package.sh"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "^2.2.0",
+    "@tauri-apps/plugin-dialog": "^2.9.0"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.2.7",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.7"
+  }
+}

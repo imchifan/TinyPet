@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>小黑画板</title>
+<style>
+  :root { --bg: #1c1d22; --panel: #26272e; --line: #3a3b44; --text: #e6e6ea; --sub: #9a9aa6; --accent: #e0703a; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 13px/1.5 -apple-system, "PingFang SC", sans-serif; display: flex; gap: 14px; padding: 14px; min-height: 100vh; }
+  #stage { position: relative; flex: 0 0 auto; border-radius: 12px; overflow: hidden; background: #e9eaee; touch-action: none; }
+  #stage canvas { position: absolute; left: 0; top: 0; }
+  #ink { cursor: crosshair; }
+  aside { flex: 1; min-width: 240px; max-width: 320px; display: flex; flex-direction: column; gap: 12px; }
+  .box { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; }
+  .box h3 { margin: 0 0 8px; font-size: 12px; font-weight: 600; color: var(--sub); }
+  .row { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+  button { background: #33343c; color: var(--text); border: 1px solid var(--line); border-radius: 7px; padding: 5px 10px; font: inherit; cursor: pointer; }
+  button.on { border-color: var(--accent); color: #fff; background: #4a3328; }
+  button.main { background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 600; width: 100%; padding: 8px; }
+  .sw { width: 24px; height: 24px; border-radius: 50%; padding: 0; border: 2px solid transparent; }
+  .sw.on { border-color: #fff; }
+  textarea { width: 100%; min-height: 110px; resize: vertical; background: #1f2026; color: var(--text); border: 1px solid var(--line); border-radius: 8px; padding: 8px; font: inherit; }
+  input[type=range] { width: 100%; }
+  #status { color: var(--sub); min-height: 1.5em; }
+  .tip { color: var(--sub); font-size: 12px; }
+</style>
+</head>
+<body>
+  <div id="stage"><canvas id="bg"></canvas><canvas id="ink"></canvas></div>
+  <aside>
+    <div class="box">
+      <h3>看哪里</h3>
+      <div class="row" id="views"></div>
+      <div style="margin-top:8px" class="tip">底图透明度</div>
+      <input id="fade" type="range" min="15" max="100" value="100" />
+    </div>
+    <div class="box">
+      <h3>画笔</h3>
+      <div class="row" id="colors"></div>
+      <div class="row" style="margin-top:8px" id="sizes"></div>
+      <div class="row" style="margin-top:8px">
+        <button id="eraser">橡皮</button>
+        <button id="undo">撤销 ⌘Z</button>
+        <button id="clear">清空</button>
+      </div>
+    </div>
+    <div class="box">
+      <h3>文字说明（可选）</h3>
+      <textarea id="note" placeholder="比如：这里的头发外轮廓要分成几束，每束末端往里收……"></textarea>
+    </div>
+    <button class="main" id="send">发给 Claude</button>
+    <button id="download">下载 PNG</button>
+    <div id="status"></div>
+    <div class="tip">画好点「发给 Claude」，然后在对话里说一声就行。</div>
+  </aside>
+  <script type="module" src="/src/draw-page.ts"></script>
+</body>
+</html>

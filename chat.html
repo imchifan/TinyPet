@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>G娘</title>
+    <link rel="stylesheet" href="/src/chat.css" />
+  </head>
+  <body>
+    <section id="chat">
+      <header>
+        <button id="chat-title" type="button" class="title">新对话 ▾</button>
+        <button id="chat-new" type="button" class="icon" title="新对话">＋</button>
+        <button id="chat-gear" type="button" class="icon" title="账号与设置">⚙</button>
+        <button id="chat-close" type="button" class="icon" title="收起（Esc）" aria-label="收起">✕</button>
+      </header>
+
+      <div id="chat-log" class="view" aria-live="polite"></div>
+
+      <div id="chat-sessions" class="view" hidden>
+        <input id="chat-search" type="search" placeholder="搜索会话（和 Codex 共用）" autocomplete="off" />
+        <div id="chat-session-list"></div>
+      </div>
+
+      <div id="chat-settings" class="view" hidden>
+        <div class="set-group">
+          <div class="set-label"><span id="chat-engine">Codex</span> 账号</div>
+          <div id="acct-name" class="set-value">…</div>
+          <div id="acct-plan" class="set-hint"></div>
+          <div class="set-row">
+            <button id="acct-signin" type="button">切换账号…</button>
+            <button id="acct-signout" type="button" class="no">退出登录</button>
+          </div>
+          <div class="set-hint">账号和 Codex 桌面版共用：在这里换，那边也会跟着换。</div>
+        </div>
+        <div class="set-group">
+          <div class="set-label">新对话的工作目录</div>
+          <div id="set-cwd" class="set-value mono">…</div>
+          <div class="set-row"><button id="set-cwd-pick" type="button">换一个文件夹…</button></div>
+          <div class="set-hint">打开已有会话时，用的是那个会话自己的目录。</div>
+        </div>
+        <div class="set-row">
+          <button id="chat-back" type="button">返回聊天</button>
+          <button id="chat-more" type="button">G娘的设置…</button>
+        </div>
+      </div>
+
+      <div id="chat-status" hidden>
+        <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span id="chat-status-text">在想…</span>
+        <button id="chat-stop" type="button">停下</button>
+      </div>
+      <div id="chat-peek" hidden title="AI 此刻真正在看的东西">
+        <div class="peek-path"><span class="peek-icon"></span><span class="peek-where"></span></div>
+        <div class="peek-lines"></div>
+      </div>
+      <div id="chat-files" hidden></div>
+      <div class="composer">
+        <textarea id="chat-input" rows="1" placeholder="问问G娘…"></textarea>
+        <div class="bar">
+          <button id="chat-attach" type="button" class="icon" title="添加文件（也可以直接拖到G娘身上）">＋</button>
+          <select id="chat-perm" title="权限"></select>
+          <span class="spacer"></span>
+          <select id="chat-model" title="模型"></select>
+          <select id="chat-effort" title="思考力度"></select>
+        </div>
+      </div>
+    </section>
+    <script type="module" src="/src/chat-window.ts"></script>
+  </body>
+</html>

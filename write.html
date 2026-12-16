@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <title>签名</title>
+    <link rel="stylesheet" href="/src/write.css" />
+  </head>
+  <body>
+    <canvas id="ink"></canvas>
+    <canvas id="now"></canvas>
+    <div id="hint"><b>在这里写下你的签名</b><span>按住鼠标或触控板写，写多大都可以</span></div>
+    <i id="line"></i>
+    <div id="bar" role="toolbar" aria-label="签名">
+      <label>粗细 <input id="width" type="range" min="1" max="10" step="1" /><b id="width-n">3</b></label>
+      <span id="colors"></span>
+      <button id="undo" type="button" disabled>撤销</button>
+      <button id="clear" type="button" disabled>清空</button>
+      <button id="cancel" type="button">取消</button>
+      <button id="done" class="main" type="button" disabled>生成</button>
+    </div>
+    <script type="module" src="/src/write.ts"></script>
+  </body>
+</html>

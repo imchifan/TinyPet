@@ -1,0 +1,26 @@
+node_modules/
+dist/
+src-tauri/target/
+src-tauri/gen/
+*.log
+.DS_Store
+Thumbs.db
+__pycache__/
+
+# packages and films go to Releases
+release/
+promo/*.mp4
+
+# working notes and old drafts, kept locally
+CLAUDE.md
+sketches/
+mark.html
+art-source/old-icons/
+art-source/old-shots/
+public/characters/gpt-niang/docs/
+
+# never: keys and certificates
+*.p12
+*.pem
+*.key
+.env*

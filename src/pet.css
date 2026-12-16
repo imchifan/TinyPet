@@ -1,0 +1,35 @@
+:root {
+  --card: rgba(43, 39, 53, 0.97);
+  --ink: #f4f1ea;
+  --muted: rgba(244, 241, 234, 0.6);
+  --line: rgba(244, 241, 234, 0.14);
+  --accent: #e6b866; /* 琥珀, her default iris */
+  --err: #f2a3a3;
+  --tail-x: 50%; /* set from main.ts: where her head is, so the tail points at it */
+}
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; overflow: hidden; background: transparent; user-select: none; -webkit-user-select: none; }
+body { font: 13px -apple-system, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif; }
+/* a strip above her head holds the tag that says what she is busy with (keep in sync with LABEL_H in main.ts) */
+:root { --label-h: 28px; }
+#pet { position: fixed; left: 0; right: 0; bottom: 0; top: var(--label-h); width: 100%; height: calc(100% - var(--label-h)); touch-action: none; cursor: grab; }
+#bubble { position: fixed; left: 8px; right: 8px; top: 6px; padding: 7px 10px; border-radius: 12px; background: var(--card); color: var(--ink); line-height: 1.45; text-align: center; pointer-events: none; }
+/* props and effects over her (folders, pages, bubbles…), same box as the pet canvas */
+#fx { position: fixed; left: 0; right: 0; bottom: 0; top: var(--label-h); width: 100%; height: calc(100% - var(--label-h)); pointer-events: none; }
+body.browser { background: #dfe4e4; }
+/* a file is being dragged over the window */
+
+/* what she is busy with: 📄 chat.ts, 📂 src/agents… */
+#act {
+  position: fixed; top: 2px; left: 50%; transform: translateX(-50%);
+  max-width: calc(100% - 6px); height: 22px; padding: 0 10px; border-radius: 999px;
+  background: rgba(43, 39, 53, 0.88); color: #f4f1ea;
+  font: 500 13px/22px -apple-system, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis; pointer-events: none;
+  animation: act-in 0.18s ease-out;
+}
+#act[hidden] { display: none; }
+#act[data-kind="ask"] { background: rgba(160, 110, 40, 0.92); }
+#act[data-kind="fail"] { background: rgba(150, 70, 70, 0.9); }
+@keyframes act-in { from { opacity: 0; transform: translate(-50%, 3px); } to { opacity: 1; transform: translate(-50%, 0); } }
+@media (prefers-reduced-motion: reduce) { #act { animation: none; } }

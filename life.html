@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>小黑动作预览</title>
+    <style>
+      :root { --bg: #eef1f0; --card: #f8f9f8; --ink: #2b2735; --muted: #6d6878; --line: #dcdfde; --accent: #b9842d; }
+      @media (prefers-color-scheme: dark) { :root { --bg: #1f1d25; --card: #2b2833; --ink: #f1eee8; --muted: #a9a3b3; --line: #3b3745; --accent: #e6b866; } }
+      * { box-sizing: border-box; }
+      body { margin: 0; background: var(--bg); color: var(--ink); font: 13px -apple-system, "PingFang SC", sans-serif; }
+      main { display: grid; grid-template-columns: minmax(280px, 420px) 1fr; gap: 16px; max-width: 1100px; margin: 0 auto; padding: 16px; }
+      @media (max-width: 760px) { main { grid-template-columns: 1fr; } }
+      .stage { position: relative; aspect-ratio: 760 / 994; background: radial-gradient(circle at 50% 40%, #f9faf9, #dfe4e4 72%); border-radius: 12px; overflow: hidden; }
+      #pet { position: absolute; left: 0; right: 0; bottom: 0; top: 28px; width: 100%; height: calc(100% - 28px); }
+      #fx { position: absolute; left: 0; right: 0; bottom: 0; top: 28px; width: 100%; height: calc(100% - 28px); pointer-events: none; }
+      #act { position: absolute; top: 4px; left: 50%; transform: translateX(-50%); padding: 0 10px; height: 22px; border-radius: 999px; background: rgba(43,39,53,.88); color: #f4f1ea; font: 500 13px/22px -apple-system, sans-serif; white-space: nowrap; }
+      #act[hidden] { display: none; }
+      .now { margin-top: 8px; color: var(--muted); }
+      .now b { color: var(--ink); }
+      h1 { font-size: 18px; margin: 0 0 4px; }
+      h2 { font-size: 13px; margin: 14px 0 6px; color: var(--muted); font-weight: 600; }
+      p { margin: 0 0 8px; color: var(--muted); }
+      .btns { display: flex; flex-wrap: wrap; gap: 6px; }
+      button { font: inherit; color: var(--ink); background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 4px 10px; cursor: pointer; }
+      button:hover { border-color: var(--accent); }
+      button.on { background: var(--ink); color: var(--bg); }
+      button.demo { border-color: var(--accent); font-weight: 600; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <section>
+        <div class="stage"><canvas id="pet"></canvas><canvas id="fx"></canvas><div id="act" hidden></div></div>
+        <div class="now">状态 <b id="state">idle</b> · 小动作 <b id="beat">—</b></div>
+      </section>
+      <section>
+        <h1>小黑动作预览</h1>
+        <p>她一直在「活着」：会自己东张西望、伸懒腰、抖耳朵、打瞌睡；鼠标移到画面上她会看你的鼠标。下面可以切换状态、单独触发某个小动作，或者回放一段 Codex 干活的过程。</p>
+        <div class="btns"><button id="demo" class="demo" type="button">▶ 回放一次 Codex 干活</button></div>
+        <h2>状态（模拟 AI 正在做的事）</h2>
+        <div class="btns" id="states"></div>
+        <h2>小动作（单独触发）</h2>
+        <div class="btns" id="beats"></div>
+      </section>
+    </main>
+    <script type="module" src="/src/life.ts"></script>
+  </body>
+</html>

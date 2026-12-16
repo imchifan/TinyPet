@@ -1,0 +1,26 @@
+/* The status pill (peek window and the 表情 / 动作 demo): a light pill in G娘's white-lilac look; its border and
+   text take the colour of what the AI is doing (tone classes from src/agents/pill.ts). */
+.tp-pill {
+  --c: 143, 168, 214; --t: 70, 98, 150; /* border rgb, text rgb */
+  font: 600 13px/1 -apple-system, "PingFang SC", sans-serif;
+  max-width: calc(100% - 12px); box-sizing: border-box; padding: 7px 13px; border-radius: 999px;
+  background: rgba(252, 251, 255, 0.96); border: 1.5px solid rgba(var(--c), 0.95); color: rgb(var(--t));
+  box-shadow: 0 2px 8px rgba(143, 131, 214, 0.25);
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+  opacity: 0; transform: translateY(4px); transition: opacity .18s, transform .18s, border-color .25s, color .25s;
+}
+.tp-pill.on { opacity: calc(1 - var(--age, 0) * 0.22); transform: none; } /* older ones (pushed up) a little fainter */
+.tp-pill.gone { opacity: 0; transform: translateY(-6px); }
+/* a stack of pills over her head: the newest at the bottom */
+.tp-pills { display: flex; flex-direction: column; justify-content: flex-end; align-items: center; gap: 6px; }
+.tp-pill .who { color: #2f2b45; }
+.tp-pill.think { --c: 143, 168, 214; --t: 70, 98, 150; }  /* thinking: cool blue */
+.tp-pill.read  { --c: 120, 190, 215; --t: 40, 120, 150; }  /* reading / folders / searching: sky */
+.tp-pill.run   { --c: 196, 186, 90;  --t: 120, 110, 30; }  /* commands / tools: olive yellow */
+.tp-pill.edit  { --c: 160, 145, 230; --t: 100, 85, 180; }  /* editing: lilac */
+.tp-pill.web   { --c: 110, 200, 170; --t: 40, 130, 100; }  /* web: mint */
+.tp-pill.talk  { --c: 190, 182, 220; --t: 100, 94, 130; }  /* what it says in between */
+.tp-pill.ask   { --c: 236, 168, 96;  --t: 170, 100, 30; }  /* waiting for you: orange */
+.tp-pill.done  { --c: 120, 200, 130; --t: 50, 140, 70; }   /* done: green */
+.tp-pill.fail  { --c: 232, 130, 140; --t: 190, 70, 85; }   /* failed: red */
+.tp-pill.stop  { --c: 180, 176, 192; --t: 110, 106, 124; } /* stopped: grey */
