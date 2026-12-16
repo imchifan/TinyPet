@@ -15,6 +15,7 @@
     <a href="#features"><strong>✨&nbsp;能做什么</strong></a> ·
     <a href="#privacy"><strong>🔒&nbsp;隐私</strong></a> ·
     <a href="#dev"><strong>🛠&nbsp;自己构建</strong></a> ·
+    <a href="#contact"><strong>💌&nbsp;联系作者</strong></a> ·
     <a href="#license"><strong>📄&nbsp;许可</strong></a>
   </p>
 </div>
@@ -136,6 +137,14 @@ promo/                    宣传片的源码：画面和声音都由代码生成
 </details>
 
 欢迎提 Issue 和 PR。
+
+<a id="contact"></a>
+
+## 💌 联系作者
+
+有问题、建议，或者想聊聊 TinyPet，欢迎写信给我：[imchifan@163.com](mailto:imchifan@163.com)
+
+遇到 bug 也可以直接提 [Issue](../../issues)。
 
 <a id="license"></a>
 
