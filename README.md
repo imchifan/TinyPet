@@ -23,8 +23,6 @@
 
 愿她陪你敲下的每一个字都顺顺利利，累了就停下来摸摸她的头，歇一会儿。祝你天天开心～
 
-**TinyPet** is a free desktop pet for macOS. She types along with you, covers her eyes while you enter a password, reacts to ⌘C / ⌘V, and opens a little phone full of handy tools. Built with Rust + Tauri 2. The interface is in Chinese. Code is MIT; the character art is CC BY-NC-SA 4.0 (non-commercial).
-
 ## 🎬 演示
 
 <img src="docs/typing.webp" alt="她跟着你打字：开心、大笑、冒汗、有点累，最后趴下" width="100%" />
