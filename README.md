@@ -1,8 +1,7 @@
 <div align="center">
   <img src="docs/icon.png" alt="TinyPet" width="96" height="96" />
-  <h1>TinyPet — 会陪你打字的桌面宠物</h1>
+  <h1>TinyPet: 以 ChatGPT 二次元人物形象制作的免费开源陪伴桌宠</h1>
   <p>
-    <strong>以 ChatGPT 二次元人物形象制作的免费开源陪伴桌宠</strong><br />
     <sub>Rust + Tauri 2 · 安装包不到 10 MB · 打字内容不保存、不上传</sub>
   </p>
   <p>
@@ -30,20 +29,18 @@
 
 <img src="docs/typing.webp" alt="她跟着你打字：开心、大笑、冒汗、有点累，最后趴下" width="100%" />
 
-<p align="center"><sub>为了好看，动图里每个阶段缩短了；实际要连续飞快地打 15 秒左右，她才会趴下。</sub><br /><a href="../../releases/latest">更多功能的宣传片（1080p，有声音）在最新版的附件里 →</a></p>
-
 <a id="features"></a>
 
 ## ✨ 能做什么
 
 <table>
   <tr>
-    <td width="50%" valign="top"><img src="docs/typing.jpg" alt="她跟着你打字" /><br /><strong>⌨️ 跟着你打字</strong><br />你敲哪个键，她就敲哪个键。打得越快她越开心，一直飞快地打，她会冒汗、累趴。键盘有 42 / 49 / 61 / 68 / 87 / 108 键六种，可以朝向你或朝向她。</td>
-    <td width="50%" valign="top"><img src="docs/shortcuts.jpg" alt="快捷键小动作" /><br /><strong>✂️ 快捷键有小动作</strong><br />⌘C 蹦出小文件夹，⌘V 弹出一张纸，⌘X 剪开，⌘S 盖个勾。半秒就结束，不打断你。</td>
+    <td width="50%"><img src="docs/typing.jpg" alt="你打字，她也跟着打" /></td>
+    <td width="50%"><img src="docs/shortcuts.jpg" alt="快捷键也有小动作" /></td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><img src="docs/clean.jpg" alt="清理桌面截图" /><br /><strong>🧹 一键清理桌面截图</strong><br />她用尾巴一拍删除键，截图全部移到废纸篓，可以撤销。只动系统自动命名的截图，你改过名的不碰。</td>
-    <td width="50%" valign="top"><strong>🙈 输密码时捂住眼睛</strong><br />系统进入安全输入时，她会捂眼，也不再跟着敲。<br /><br /><strong>👋 有脾气的小互动</strong><br />摸头开心，点身子害羞，左右摇她会晕，甩到屏幕边会撞出包。你一巴掌拍在键盘上，她也跟着砸。<br /><br /><strong>😴 会犯困，也会躲起来</strong><br />30 秒不动打瞌睡，90 秒睡着。玩游戏、全屏看视频时自动安静。</td>
+    <td width="50%"><img src="docs/clean.jpg" alt="尾巴一拍，桌面截图全清空" /></td>
+    <td width="50%"><img src="docs/privacy.jpg" alt="你输密码，她捂住眼睛" /></td>
   </tr>
 </table>
 
@@ -57,17 +54,7 @@
 
 <sub>图里都是示例数据。</sub>
 
-- **搜索框**：打开应用、找文件、算算式、设提醒（「10分钟后提醒我喝水」）
-- **全屏截图、新建终端、清理截图**
-- **小表情**：点一下就复制成透明背景的图片
-- **电子签名**：手写，生成透明背景的 PNG
-- **倒数日**：可以重复、换背景，自动列出纪念日
-- **手帐**：她每天记一页，你敲了多少键、什么时候最忙
-- **剪贴板**：最近三条文字，密码管理器的内容不记
-- **这台电脑**：CPU、内存、磁盘，点开看谁最占资源
-- **把文件拖给她**：转格式、压缩、缩小图片、复制路径
-- **插线显示 iPhone 画面**：只能看，不保存
-- **Codex**（可选）：装了 ChatGPT 桌面版并登录后，可以看额度、把文件交给它、和 G娘聊天
+还有全屏截图、小表情、电子签名、剪贴板和格式转换。
 
 <a id="download"></a>
 

@@ -230,4 +230,20 @@ export function step(draw = true) {
   return t;
 }
 export const TOTAL = Math.round(END * FPS);
-window.promo = { setup, step, TOTAL, out, get ticks() { return ticks; } };
+/** one picture for the README: docs/privacy.jpg (typing.jpg and shortcuts.jpg there are moments of the film) */
+function privacy() {
+  pet.setMode('cover');
+  for (let i = 0; i < 100; i++) { if (i === 60 || i === 76) pet.coverKey(); pet.tick(1 / 60); }
+  ground(1, 3); words('你输密码，', 110, 250, 122, 0, 9); words('她捂住眼睛', 110, 410, 122, 0, 9, { color: VIO });
+  g.save(); g.shadowColor = 'rgba(70,50,140,.22)'; g.shadowBlur = 50; g.shadowOffsetY = 20; g.fillStyle = '#fff'; rr(110, 520, 760, 150, 40); g.fill(); g.restore();
+  g.fillStyle = INK; for (let i = 0; i < 8; i++) { g.beginPath(); g.arc(190 + i * 62, 595, 17, 0, 7); g.fill(); }
+  g.fillStyle = VIO; g.fillRect(680, 560, 5, 70);
+  her(1400, 560, 1.06);
+}
+/** docs/clean.jpg: the screenshots still there, her tail up */
+function clean() {
+  pet.wipe(); for (let i = 0; i < 37; i++) pet.tick(1 / 60);
+  ground(3, 8.4); shots(SLAP - 0.02); her(1330, 560, 1.12);
+  words('尾巴一拍，', 90, 190, 112, 0, 9, { color: '#ffffff' }); words('截图全清空', 90, 330, 112, 0, 9, { color: '#f0468c' });
+}
+window.promo = { setup, step, privacy, clean, TOTAL, out, get ticks() { return ticks; } };
