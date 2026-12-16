@@ -60,7 +60,7 @@
 - 📁 **把文件拖给她**：转换格式、压缩、缩小图片，结果放在原文件旁边，不会覆盖原来的。
 - 📋 **剪贴板**：记住最近复制的三条文字，点一下就能再用；密码管理器里复制的不会记。
 - 💻 **这台电脑**：CPU、内存、磁盘一眼看清，点开就知道是谁最占资源。
-- 🤖 **连接 Codex**（可选）：登录 ChatGPT 桌面版后，可以看剩余额度、把文件交给它，也能直接和 G娘聊天。
+- 🤖 **连接 Codex**（可选）：登录 ChatGPT 桌面版后，可以看剩余额度、把文件交给它，也能直接和角色聊天。
 
 <a id="download"></a>
 
@@ -87,7 +87,7 @@
 | ⇧ + 右键点她 | 安静 / 回来 |
 | 点头 / 点身子 / 点她的键盘 | 开心 / 害羞 / 敲那个键 |
 | 按住拖动 | 搬家；贴到屏幕左右边，她会探头 |
-| ⌥⇧Space | 和 G娘说话（需要 Codex） |
+| ⌥⇧Space | 和角色说话（需要 Codex） |
 | 右键点她 | 菜单，退出也在里面 |
 
 前两个快捷键可以在手机的「设置」里改。
@@ -142,7 +142,7 @@ promo/                    宣传片的源码：画面和声音都由代码生成
 ## 📄 许可与致谢
 
 - **代码**：[MIT](LICENSE)。
-- **G娘立绘**：来自 [CrossPet](https://github.com/lokicorvus/crosspet)，角色设计「御姐白龙」ZipZipPipe，[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)，**不可商用**，改动后要用同样的许可。
+- **角色立绘**：来自 [CrossPet](https://github.com/lokicorvus/crosspet)，角色设计「御姐白龙」ZipZipPipe，[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)，**不可商用**，改动后要用同样的许可。
 - **桌宠外壳**源自 [KuroCat](https://github.com/qianyiai/KuroCat)（MIT），很多动作设计也参考了它，感谢。
 - 其他素材和依赖见 [NOTICE.md](NOTICE.md)。
 
