@@ -2,7 +2,7 @@
   <img src="docs/icon.png" alt="TinyPet" width="96" height="96" />
   <h1>TinyPet — 会陪你打字的 Mac 桌面宠物</h1>
   <p>
-    <strong>你敲键盘，她也跟着敲；你输密码，她会捂住眼睛</strong><br />
+    <strong>以 ChatGPT 二次元人物形象制作的免费开源陪伴桌宠</strong><br />
     <sub>Rust + Tauri 2 · 安装包不到 10 MB · 打字内容不保存、不上传</sub>
   </p>
   <p>
