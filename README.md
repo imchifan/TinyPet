@@ -20,9 +20,9 @@
   </p>
 </div>
 
-你好，TinyPet 是我以 ChatGPT 的二次元拟人形象为基础，借鉴 [KuroCat](https://github.com/qianyiai/KuroCat) 中大肥鱼的打字和键鼠互动实现的 Mac 桌面宠物。我为她添加了更多表情和交互细节，也加入了一些简单的小功能（⇧ + 左键点她，进入菜单界面）。
+你好，TinyPet 是我以 ChatGPT 的二次元拟人形象为基础，借鉴 [KuroCat](https://github.com/qianyiai/KuroCat) 中大肥鱼的打字和键鼠互动实现的 Mac 桌面宠物。我为她添加了更多表情和交互细节，也加入了一些简单的小功能（⇧ + 左键点她，进入菜单界面）。希望你能喜欢！
 
-希望你能喜欢！愿她陪你敲下的每一个字都顺顺利利，累了就停下来摸摸她的头，歇一会儿。祝你天天开心～
+愿她陪你敲下的每一个字都顺顺利利，累了就停下来摸摸她的头，歇一会儿。祝你天天开心～
 
 **TinyPet** is a free desktop pet for macOS. She types along with you, covers her eyes while you enter a password, reacts to ⌘C / ⌘V, and opens a little phone full of handy tools. Built with Rust + Tauri 2. The interface is in Chinese. Code is MIT; the character art is CC BY-NC-SA 4.0 (non-commercial).
 
